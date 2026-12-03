@@ -690,7 +690,12 @@
    "message_id": 98,
    "file_id": "BAACAgQAAxkDAANiaxFeWHoOoRS1L5zfp7veo6MJ2tkAAgcnAAKuXJBQeJbpr2iY0ZA9BA",
    "sent_at": 1796300376,
-   "status": "pending"
+   "status": "published",
+   "published_at": 1796302225,
+   "posted": {
+    "YouTube": "https://youtube.com/shorts/t-aG-grdhpk"
+   },
+   "youtube_id": "t-aG-grdhpk"
   },
   {
    "id": "2567429198",
