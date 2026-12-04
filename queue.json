@@ -704,7 +704,12 @@
    "message_id": 99,
    "file_id": "BAACAgQAAxkDAANjaxFepqzuWD2cJrRSzuGt8ngvftcAAgsnAAKuXJBQ96fMXtYnOMc9BA",
    "sent_at": 1796300454,
-   "status": "pending"
+   "status": "published",
+   "published_at": 1796412286,
+   "posted": {
+    "YouTube": "https://youtube.com/shorts/RtdeHhE6aXI"
+   },
+   "youtube_id": "RtdeHhE6aXI"
   },
   {
    "id": "3114659474",
@@ -713,7 +718,13 @@
    "message_id": 101,
    "file_id": "BAACAgQAAxkDAANlaxJ9mdpN9uMwg-edtjYEDqbEEg0AApkgAAKuXJhQA5fVU-hiplo9BA",
    "sent_at": 1796373914,
-   "status": "pending"
+   "status": "published",
+   "published_at": 1796412286,
+   "posted": {
+    "YouTube": "https://youtube.com/shorts/chPMCvb17-Y",
+    "Instagram": "https://www.instagram.com/reel/DgidHocPlwS/"
+   },
+   "youtube_id": "chPMCvb17-Y"
   },
   {
    "id": "2778623020",
@@ -722,7 +733,13 @@
    "message_id": 102,
    "file_id": "BAACAgQAAxkDAANmaxJ9zDTz4SKoxRtPyG0J1yxpTe0AApogAAKuXJhQ8a4F34NaQAI9BA",
    "sent_at": 1796373965,
-   "status": "pending"
+   "status": "published",
+   "published_at": 1796412286,
+   "posted": {
+    "YouTube": "https://youtube.com/shorts/66y8ktrBJbo",
+    "Instagram": "https://www.instagram.com/reel/DgidOSCT2Ky/"
+   },
+   "youtube_id": "66y8ktrBJbo"
   },
   {
    "id": "1226621554",
@@ -731,7 +748,13 @@
    "message_id": 104,
    "file_id": "BAACAgQAAxkDAANoaxMKXG6QZMznh3_F2dY8TS_yoOcAAnghAALupplQejLchGfwNLo9BA",
    "sent_at": 1796409949,
-   "status": "pending"
+   "status": "published",
+   "published_at": 1796412286,
+   "posted": {
+    "YouTube": "https://youtube.com/shorts/7Mcqi0s4joo",
+    "Instagram": "https://www.instagram.com/reel/DgidUyFztGB/"
+   },
+   "youtube_id": "7Mcqi0s4joo"
   },
   {
    "id": "3880663541",
@@ -740,7 +763,12 @@
    "message_id": 105,
    "file_id": "BAACAgQAAxkDAANpaxMKmEx1ejNuz4wybsyTgs56iOsAAnkhAALupplQNmSfyTXUpn09BA",
    "sent_at": 1796410008,
-   "status": "pending"
+   "status": "published",
+   "published_at": 1796412286,
+   "posted": {
+    "YouTube": "https://youtube.com/shorts/yOlVxdki0VM"
+   },
+   "youtube_id": "yOlVxdki0VM"
   }
  ]
 }
