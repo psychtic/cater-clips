@@ -777,7 +777,13 @@
    "message_id": 111,
    "file_id": "BAACAgQAAxkDAANvaxN0KSjvw40zLoysizOfWcxK5NIAAjAiAALupplQEBVjC3mg5dY9BA",
    "sent_at": 1796437033,
-   "status": "pending"
+   "status": "published",
+   "published_at": 1796481573,
+   "posted": {
+    "YouTube": "https://youtube.com/shorts/SpTm7AXvDFA",
+    "Instagram": "https://www.instagram.com/reel/Dgkg8MPhBtL/"
+   },
+   "youtube_id": "SpTm7AXvDFA"
   },
   {
    "id": "1228608988",
@@ -786,7 +792,11 @@
    "message_id": 112,
    "file_id": "BAACAgQAAxkDAANwaxN0bT4BU_FfGVsnZe2dl0sp0mQAAjIiAALupplQK3NqJdtj-KA9BA",
    "sent_at": 1796437101,
-   "status": "pending"
+   "status": "published",
+   "published_at": 1796481573,
+   "posted": {
+    "Instagram": "https://www.instagram.com/reel/DgkhCqRTUJF/"
+   }
   },
   {
    "id": "1555730514",
@@ -795,7 +805,11 @@
    "message_id": 113,
    "file_id": "BAACAgQAAxkDAANxaxQZM2jJwKeW4_EXxj6A0gAB6ZB1AAJJIQAC7qahULAtMilsravbPQQ",
    "sent_at": 1796479283,
-   "status": "pending"
+   "status": "published",
+   "published_at": 1796481573,
+   "posted": {
+    "Instagram": "https://www.instagram.com/reel/DgkhJuOMpVG/"
+   }
   },
   {
    "id": "141534877",
@@ -804,7 +818,11 @@
    "message_id": 114,
    "file_id": "BAACAgQAAxkDAANyaxQZaEqRuUC3asDYO4zqzFQ0JIsAAkohAALupqFQAAGlFlOV3TSLPQQ",
    "sent_at": 1796479337,
-   "status": "pending"
+   "status": "published",
+   "published_at": 1796481573,
+   "posted": {
+    "Instagram": "https://www.instagram.com/reel/DgkhPzTh_sy/"
+   }
   }
  ]
 }
