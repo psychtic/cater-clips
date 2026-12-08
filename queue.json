@@ -981,7 +981,13 @@
    "message_id": 137,
    "file_id": "BAACAgQAAxkDAAOJaxemhMtdfzHb1vPqYNrf75Y6MHMAAmQiAAIfNblQK7US_2d9L549BA",
    "sent_at": 1796712069,
-   "status": "pending"
+   "status": "published",
+   "published_at": 1796767361,
+   "posted": {
+    "YouTube": "https://youtube.com/shorts/TxkLLMrK_-Q",
+    "Instagram": "https://www.instagram.com/reel/DgtCIlGBUYL/"
+   },
+   "youtube_id": "TxkLLMrK_-Q"
   },
   {
    "id": "3820655622",
@@ -990,7 +996,12 @@
    "message_id": 138,
    "file_id": "BAACAgQAAxkDAAOKaxem57CspHmDdRnRoY07zgnt8OQAAmUiAAIfNblQRCHDO2-N9gY9BA",
    "sent_at": 1796712167,
-   "status": "pending"
+   "status": "published",
+   "published_at": 1796767361,
+   "posted": {
+    "YouTube": "https://youtube.com/shorts/xpmbrqvvmH0"
+   },
+   "youtube_id": "xpmbrqvvmH0"
   },
   {
    "id": "2188183460",
