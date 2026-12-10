@@ -1063,7 +1063,13 @@
    "message_id": 151,
    "file_id": "BAACAgQAAxkDAAOXaxn0YjT9fsHMbn3AMxG4eawlMp0AArIlAAJcqNBQZLyqfdBGVUg9BA",
    "sent_at": 1796863075,
-   "status": "pending"
+   "status": "published",
+   "published_at": 1796882148,
+   "posted": {
+    "YouTube": "https://youtube.com/shorts/9k2cortNsHE",
+    "Instagram": "https://www.instagram.com/reel/Dgwc-g3qNW8/"
+   },
+   "youtube_id": "9k2cortNsHE"
   },
   {
    "id": "53625892",
@@ -1072,7 +1078,12 @@
    "message_id": 152,
    "file_id": "BAACAgQAAxkDAAOYaxn0wNn1ydqZYvn4VSmdYs1QZdEAArMlAAJcqNBQfM0uLgguVO89BA",
    "sent_at": 1796863168,
-   "status": "pending"
+   "status": "published",
+   "published_at": 1796882148,
+   "posted": {
+    "YouTube": "https://youtube.com/shorts/vxpwMUu7N9s"
+   },
+   "youtube_id": "vxpwMUu7N9s"
   }
  ]
 }
