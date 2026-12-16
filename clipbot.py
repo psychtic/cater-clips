@@ -32,7 +32,8 @@ CHANNEL = os.environ.get("TWITCH_CHANNEL", "carterefe")      # twitch.tv/<this>
 CREDIT = os.environ.get("CREDIT_NAME", "Carter Efe")         # name shown in video
 MAX_PER_RUN = int(os.environ.get("MAX_PER_RUN", "2"))        # videos per run
 MIN_SECONDS = int(os.environ.get("MIN_SECONDS", "12"))       # skip tiny clips
-MAX_AGE_HOURS = int(os.environ.get("MAX_AGE_HOURS", "720"))  # look back 30 days
+MAX_AGE_HOURS = int(os.environ.get("MAX_AGE_HOURS", "24"))    # only clips from the last day
+SAME_SCENE_MINUTES = int(os.environ.get("SAME_SCENE_MINUTES", "10"))  # one clip per moment
 CAPTIONS = os.environ.get("CAPTIONS", "1") == "1"
 WHISPER_MODEL = os.environ.get("WHISPER_MODEL", "medium")    # base < small < medium
 WHISPER_LANGUAGE = os.environ.get("WHISPER_LANGUAGE", "en")  # "" = auto-detect
@@ -140,7 +141,7 @@ def fetch_clips_api():
 def fetch_clips_backup():
     """No-key way: yt-dlp reads the public clips page. Less steady than the API,
     because Twitch can change that page without warning."""
-    page = f"https://www.twitch.tv/{CHANNEL}/clips?filter=clips&range=30d"
+    page = f"https://www.twitch.tv/{CHANNEL}/clips?filter=clips&range=24hr"
     res = subprocess.run(["yt-dlp", "--flat-playlist", "-J", "--playlist-end", "60", page],
                          capture_output=True, text=True, timeout=180)
     if res.returncode != 0:
@@ -173,14 +174,33 @@ def fetch_clips():
     return clips
 
 
-def pick_clips(clips, seen):
+def pick_clips(clips, seen, sent=()):
     cutoff = datetime.now(timezone.utc) - timedelta(hours=MAX_AGE_HOURS)
     good = [c for c in clips
             if c["id"] not in seen
             and (c["created"] is None or c["created"] >= cutoff)
             and (c["duration"] == 0 or c["duration"] >= MIN_SECONDS)]
-    good.sort(key=lambda c: c["views"], reverse=True)  # keeps page order if no view counts
-    return good[:MAX_PER_RUN]
+    oldest = datetime.min.replace(tzinfo=timezone.utc)
+    good.sort(key=lambda c: c["created"] or oldest, reverse=True)  # newest first
+
+    # Many viewers clip the same moment, so skip clips made close to one we already have.
+    had = set(seen) | set(sent)
+    taken = [c["created"] for c in clips if c["id"] in had and c["created"]]
+    for i in had:  # live catcher ids are "live_" + the time in seconds
+        if i.startswith("live_") and i[5:].isdigit():
+            taken.append(parse_time(int(i[5:])))
+    gap = timedelta(minutes=SAME_SCENE_MINUTES)
+    chosen = []
+    for c in good:
+        if len(chosen) >= MAX_PER_RUN:
+            break
+        when = c["created"]
+        if when and any(abs(when - t) < gap for t in taken):
+            continue
+        chosen.append(c)
+        if when:
+            taken.append(when)
+    return chosen
 
 
 def download(clip_url, out_path):
@@ -487,7 +507,7 @@ def main():
         return 1
 
     seen = load_seen()
-    chosen = pick_clips(clips, seen)
+    chosen = pick_clips(clips, seen, [i["id"] for i in load_queue()["items"]])
     log(f"{len(chosen)} new clip(s) to process")
     if not chosen and os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch":
         # only for runs you start by hand, so the scheduled runs stay quiet
