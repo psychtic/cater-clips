@@ -1360,7 +1360,13 @@
    "message_id": 189,
    "file_id": "BAACAgQAAxkDAAO9ayPHO4GtrlTlgOVVF6JkKikdMVMAAikiAALcEBlRjYfXMi1b2kg9BA",
    "sent_at": 1797506876,
-   "status": "pending"
+   "status": "published",
+   "published_at": 1797537315,
+   "posted": {
+    "YouTube": "https://youtube.com/shorts/ASI6p6cs5UQ",
+    "Instagram": "https://www.instagram.com/reel/DhD-tJEx_Xj/"
+   },
+   "youtube_id": "ASI6p6cs5UQ"
   },
   {
    "id": "3219037851",
