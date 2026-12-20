@@ -1400,7 +1400,13 @@
    "message_id": 217,
    "file_id": "BAACAgQAAxkDAAPZaygmss_sl976x8-i7rL0BCpuX8gAAlMkAAJeVUBRI19FDL-M07w9BA",
    "sent_at": 1797793459,
-   "status": "pending"
+   "status": "published",
+   "published_at": 1797810493,
+   "posted": {
+    "YouTube": "https://youtube.com/shorts/krFIL03TjkE",
+    "Instagram": "https://www.instagram.com/reel/DhMHp9rB0tM/"
+   },
+   "youtube_id": "krFIL03TjkE"
   },
   {
    "id": "3921112648",
@@ -1409,7 +1415,12 @@
    "message_id": 218,
    "file_id": "BAACAgQAAxkDAAPaaygm_9jZOydJG6wTrKwLqc_Uc-sAAlQkAAJeVUBRHiMBOAU8knI9BA",
    "sent_at": 1797793536,
-   "status": "pending"
+   "status": "published",
+   "published_at": 1797810493,
+   "posted": {
+    "YouTube": "https://youtube.com/shorts/i3Q_unGnjc8"
+   },
+   "youtube_id": "i3Q_unGnjc8"
   },
   {
    "id": "3572184288",
@@ -1418,7 +1429,13 @@
    "message_id": 221,
    "file_id": "BAACAgQAAxkDAAPdayhfWZs86pxhw9BCaQFw4rkBJfwAAqokAAJeVUBR4aZ_dANjY109BA",
    "sent_at": 1797807961,
-   "status": "pending"
+   "status": "published",
+   "published_at": 1797810493,
+   "posted": {
+    "YouTube": "https://youtube.com/shorts/UMyuwsIqo8c",
+    "Instagram": "https://www.instagram.com/reel/DhMIFwvhFxt/"
+   },
+   "youtube_id": "UMyuwsIqo8c"
   }
  ]
 }
