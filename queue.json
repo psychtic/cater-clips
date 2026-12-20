@@ -1394,7 +1394,7 @@
    "message_id": 215,
    "file_id": "BAACAgQAAxkDAAPXayewEds4twABZ7zzlLSTEaIY_lL6AAIqIAACXlU4UUjnD4iZLfcPPQQ",
    "sent_at": 1797763089,
-   "status": "pending"
+   "status": "failed"
   },
   {
    "id": "2907277921",
@@ -1403,7 +1403,11 @@
    "message_id": 216,
    "file_id": "BAACAgQAAxkDAAPYayewSk7wRAJuNpMAAQpTQUYkQgFsAAIrIAACXlU4UeYUo095mbOjPQQ",
    "sent_at": 1797763146,
-   "status": "pending"
+   "status": "published",
+   "published_at": 1797795152,
+   "posted": {
+    "Instagram": "https://www.instagram.com/reel/DhLquQUq_CS/"
+   }
   },
   {
    "id": "1735594090",
