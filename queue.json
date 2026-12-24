@@ -1,21 +1,6 @@
 {
  "items": [
   {
-   "id": "2633608047",
-   "title": "what \ud83d\ude31\ud83d\ude31\ud83d\ude31\ud83d\ude31",
-   "description": "Fan-run clips page (unofficial). Clip from Carter Efe's Twitch stream. All credit to Carter Efe.\nWatch live: https://twitch.tv/carterefe\nOriginal clip: https://www.twitch.tv/carterefe/clip/AntsyKathishBunnyPanicVis-l8FhnxdRD2TX3wHt\n#carterefe #twitch #nigeria #shorts",
-   "message_id": 39,
-   "file_id": "BAACAgQAAxkDAAMnawVO9e319IQAAXHawAePbFFyv_MvAAJqIwAC66spUDBSUVNNllNmPQQ",
-   "sent_at": 1795510006,
-   "status": "published",
-   "published_at": 1795537038,
-   "posted": {
-    "YouTube": "https://youtube.com/shorts/lGT5u2AWUgE",
-    "Instagram": "https://www.instagram.com/reel/DgIXuWpk2T5/"
-   },
-   "youtube_id": "lGT5u2AWUgE"
-  },
-  {
    "id": "4272708487",
    "title": "gi",
    "description": "Fan-run clips page (unofficial). Clip from Carter Efe's Twitch stream. All credit to Carter Efe.\nWatch live: https://twitch.tv/carterefe\nOriginal clip: https://www.twitch.tv/carterefe/clip/GiftedSincereSharkOSfrog-lTXb70FfrEurIcZD\n#carterefe #twitch #nigeria #shorts",
@@ -1434,6 +1419,15 @@
     "Instagram": "https://www.instagram.com/reel/DhT20YLNdro/"
    },
    "youtube_id": "XNewtwOVpP4"
+  },
+  {
+   "id": "3906015820",
+   "title": "second day in Ghana #jasmie #cataefe",
+   "description": "Fan-run clips page (unofficial). Clip from Carter Efe's Twitch stream. All credit to Carter Efe.\nWatch live: https://twitch.tv/carterefe\nOriginal clip: https://www.twitch.tv/carterefe/clip/PatientMiniatureQueleaPRChase-VQ5CZaS-Zy5k46Gn\n#carterefe #twitch #nigeria #shorts",
+   "message_id": 242,
+   "file_id": "BAACAgQAAxkDAAPyayyl5xZClBedPRUDmFfOUzbvIJYAApEeAALhbWBRHbS7akFdiow9BA",
+   "sent_at": 1798088169,
+   "status": "pending"
   }
  ]
 }
