@@ -1429,7 +1429,13 @@
    "message_id": 244,
    "file_id": "BAACAgQAAxkDAAP0ay30RA2nGqv866SJG4-MnRjC4s0AAv8jAAJzwXFRUhXIBLUIJi89BA",
    "sent_at": 1798173765,
-   "status": "pending"
+   "status": "published",
+   "published_at": 1798182517,
+   "posted": {
+    "YouTube": "https://youtube.com/shorts/7YmI16IGHSw",
+    "Instagram": "https://www.instagram.com/reel/DhXNO88hBqE/"
+   },
+   "youtube_id": "7YmI16IGHSw"
   }
  ]
 }
