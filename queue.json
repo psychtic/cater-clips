@@ -1,33 +1,6 @@
 {
  "items": [
   {
-   "id": "4293605353",
-   "title": "cater",
-   "description": "Fan-run clips page (unofficial). Clip from Carter Efe's Twitch stream. All credit to Carter Efe.\nWatch live: https://twitch.tv/carterefe\nOriginal clip: https://www.twitch.tv/carterefe/clip/VivaciousNastyLapwingPermaSmug-nCDdTGpwgRMzhEcH\n#carterefe #twitch #nigeria #shorts",
-   "message_id": 43,
-   "file_id": "BAACAgQAAxkDAAMrawX0DcTcqgYhGCBVKR_5XFPsqkEAAlgiAALrqzFQCJH6pbdoitU9BA",
-   "sent_at": 1795552270,
-   "status": "published",
-   "published_at": 1795578152,
-   "posted": {
-    "Instagram": "https://www.instagram.com/reel/DgJl5_YISxI/"
-   }
-  },
-  {
-   "id": "226365628",
-   "title": "CARTEREFE",
-   "description": "Fan-run clips page (unofficial). Clip from Carter Efe's Twitch stream. All credit to Carter Efe.\nWatch live: https://twitch.tv/carterefe\nOriginal clip: https://www.twitch.tv/carterefe/clip/HardBetterCocoaKlappa-bhKkGd5Dp-WrGoll\n#carterefe #twitch #nigeria #shorts",
-   "message_id": 46,
-   "file_id": "BAACAgQAAxkDAAMuawaIfXkiRH9W07Hiz2oyevscK3EAAtglAALrqzFQL1TCdN6HQnA9BA",
-   "sent_at": 1795590269,
-   "status": "published",
-   "published_at": 1795622335,
-   "posted": {
-    "YouTube": "https://youtube.com/shorts/1gXBHIi0hPI"
-   },
-   "youtube_id": "1gXBHIi0hPI"
-  },
-  {
    "id": "3823021450",
    "title": "I\u2019m back",
    "description": "Fan-run clips page (unofficial). Clip from Carter Efe's Twitch stream. All credit to Carter Efe.\nWatch live: https://twitch.tv/carterefe\nOriginal clip: https://www.twitch.tv/carterefe/clip/SquareCarelessPlumageTooSpicy-cEB5tJ3dMGWhBTti\n#carterefe #twitch #nigeria #shorts",
@@ -1436,6 +1409,24 @@
     "Instagram": "https://www.instagram.com/reel/DhXNO88hBqE/"
    },
    "youtube_id": "7YmI16IGHSw"
+  },
+  {
+   "id": "4075938681",
+   "title": "cater efe in ghana",
+   "description": "Fan-run clips page (unofficial). Clip from Carter Efe's Twitch stream. All credit to Carter Efe.\nWatch live: https://twitch.tv/carterefe\nOriginal clip: https://www.twitch.tv/carterefe/clip/ObeseFunnyMilkTooSpicy-ECLl6_7LXsBor_I2\n#carterefe #twitch #nigeria #shorts",
+   "message_id": 246,
+   "file_id": "BAACAgQAAxkDAAP2azAS6heOf-nDzfikjh6Wr7ZdVigAAignAALTcYBRyzO-X8EgRnU9BA",
+   "sent_at": 1798312682,
+   "status": "pending"
+  },
+  {
+   "id": "591152858",
+   "title": "l",
+   "description": "Fan-run clips page (unofficial). Clip from Carter Efe's Twitch stream. All credit to Carter Efe.\nWatch live: https://twitch.tv/carterefe\nOriginal clip: https://www.twitch.tv/carterefe/clip/CaringBloodyCookieHeyGuys-pGuDJtj2cH8oZu1y\n#carterefe #twitch #nigeria #shorts",
+   "message_id": 247,
+   "file_id": "BAACAgQAAxkDAAP3azATDesGxr4YGu8YshcjZxmZBUgAAiknAALTcYBRrRNZWPPyXwE9BA",
+   "sent_at": 1798312718,
+   "status": "pending"
   }
  ]
 }
