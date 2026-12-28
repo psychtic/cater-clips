@@ -293,15 +293,23 @@ def fan_title_ok(title):
     return len(words) >= 2 and len(title.strip()) >= 10
 
 
+def backup_hook(seed):
+    """Plain headline that is true for any clip, so no video goes out without a hook."""
+    lines = [f"Watch wetin happen for {CREDIT} live", f"{CREDIT} live moment",
+             f"You need to see this {CREDIT} moment", f"Inside {CREDIT} live stream"]
+    return lines[sum(map(ord, seed)) % len(lines)]
+
+
 def make_hook(transcript, clip_title=""):
     """Short headline that says what is actually happening in the clip.
     Claude writes it from the words spoken plus the clip title. Without an API key
-    (or if Claude says it cannot tell) a descriptive fan title is used, else nothing."""
+    (or if Claude says it cannot tell) a descriptive fan title is used, else a backup line."""
     fallback = clip_title.strip() if fan_title_ok(clip_title) else ""
-    if not (HOOK and ANTHROPIC_KEY):
-        return fallback[:66] if HOOK else ""
-    if not (transcript.strip() or fallback):
+    if not HOOK:
         return ""
+    backup = fallback[:66] or backup_hook(transcript or clip_title)
+    if not ANTHROPIC_KEY or not (transcript.strip() or fallback):
+        return backup
     try:
         text = ask_claude(
             f"You write the on-screen hook for a vertical short video clip from Nigerian "
@@ -325,7 +333,7 @@ def make_hook(transcript, clip_title=""):
             return " ".join(words).strip('"')
     except Exception as e:
         log(f"  hook via Claude skipped: {type(e).__name__}")
-    return fallback[:66]
+    return backup
 
 
 def transcribe(video_path, ass_path, clip_title=""):
