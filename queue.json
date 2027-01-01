@@ -1,20 +1,6 @@
 {
  "items": [
   {
-   "id": "3526673077",
-   "title": "u",
-   "description": "Fan-run clips page (unofficial). Clip from Carter Efe's Twitch stream. All credit to Carter Efe.\nWatch live: https://twitch.tv/carterefe\nOriginal clip: https://www.twitch.tv/carterefe/clip/PrettiestZealousDunlinPJSalt-X7aR7GZYXkukiMxh\n#carterefe #twitch #nigeria #shorts",
-   "message_id": 60,
-   "file_id": "BAACAgQAAxkDAAM8awo80hGVx3kFgAQ2zAdWcE4ua84AAusfAAK2C1FQZ0wwTyCiXvY9BA",
-   "sent_at": 1795833043,
-   "status": "published",
-   "published_at": 1795876097,
-   "posted": {
-    "YouTube": "https://youtube.com/shorts/lw-slcymBm4"
-   },
-   "youtube_id": "lw-slcymBm4"
-  },
-  {
    "id": "4115616978",
    "title": "caterefe was not supposed to live stream",
    "description": "Fan-run clips page (unofficial). Clip from Carter Efe's Twitch stream. All credit to Carter Efe.\nWatch live: https://twitch.tv/carterefe\nOriginal clip: https://www.twitch.tv/carterefe/clip/SleepyIgnorantHerdStrawBeary-65IDEu8ayEOY5E48\n#carterefe #twitch #nigeria #shorts",
@@ -1438,6 +1424,15 @@
     "Instagram": "https://www.instagram.com/reel/DhitGSHzQ9H/"
    },
    "youtube_id": "odtDUgRs8og"
+  },
+  {
+   "id": "1861980726",
+   "title": "c",
+   "description": "Fan-run clips page (unofficial). Clip from Carter Efe's Twitch stream. All credit to Carter Efe.\nWatch live: https://twitch.tv/carterefe\nOriginal clip: https://www.twitch.tv/carterefe/clip/RespectfulSneakyPuddingOMGScoots-KOstixPFCwz84v1Q\n#carterefe #twitch #nigeria #shorts",
+   "message_id": 264,
+   "file_id": "BAACAgQAAxkDAAIBCGs2_dFRZVV65Sa32wbtV7hqd8bdAAJnHwACzsC4UT-gUjPpn5piPQQ",
+   "sent_at": 1798766034,
+   "status": "pending"
   }
  ]
 }
