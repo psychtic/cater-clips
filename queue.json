@@ -1433,7 +1433,12 @@
    "message_id": 270,
    "file_id": "BAACAgQAAxkDAAIBDms45nbY0xWa1nFH5it29Iqn9YwsAAK1JAACDOLIUU-h9oN7IbtnPQQ",
    "sent_at": 1798891126,
-   "status": "pending"
+   "status": "published",
+   "published_at": 1798909330,
+   "posted": {
+    "YouTube": "https://youtube.com/shorts/BStYJqB-aFs"
+   },
+   "youtube_id": "BStYJqB-aFs"
   }
  ]
 }
